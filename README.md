@@ -66,18 +66,11 @@ BARBUNYA, BOMBAY, CALI, DERMASON, HOROZ, SEKER, SIRA
 
 ```text
 Machine-Learning-Multiclass-Classification-Assignment-2/
-│
 ├── README.md
 ├── requirements.txt
 ├── test_data.csv
 ├── Machine_Learning_Assignment_2_2026CT05126.ipynb
-└── outputs/
-    ├── class_distribution.png
-    ├── correlation_heatmap.png
-    ├── confusion_matrices/
-    ├── roc_curves/
-    ├── model_comparison/
-    └── feature_importance.png  
+└── outputs  
 ```
 
 ---
